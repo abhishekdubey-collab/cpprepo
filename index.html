@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cpprepo · GreedHunterAcademy Showcase</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0b1020; color: #f8fafc; padding: 24px 16px 48px; }
+    .wrap { max-width: 900px; margin: 0 auto; display: grid; gap: 16px; }
+    .hero { padding: 20px; border-radius: 16px; border: 1px solid #26314f; background: #131b31; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    .kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; color: #a78bfa; text-transform: uppercase; }
+    h1 { margin: 4px 0 4px; font-size: 1.5rem; }
+    .sub { margin: 0; font-size: 0.88rem; color: #94a3b8; }
+    .gh-link { padding: 9px 14px; border-radius: 10px; background: #7c3aed; color: #fff; text-decoration: none; font-weight: 700; font-size: 0.84rem; }
+    .file-card { border-radius: 14px; border: 1px solid #26314f; background: #11182c; overflow: hidden; }
+    .file-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: #18223d; border-bottom: 1px solid #26314f; }
+    .file-meta { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; }
+    .ext { padding: 2px 7px; border-radius: 5px; background: rgba(56, 189, 248, 0.16); color: #38bdf8; font-size: 0.7rem; font-weight: 800; }
+    .copy-btn { border: 1px solid #334155; background: #0f172a; color: #e2e8f0; border-radius: 7px; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; }
+    pre { margin: 0; padding: 14px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.83rem; line-height: 1.55; color: #e2e8f0; }
+    footer { text-align: center; font-size: 0.78rem; color: #94a3b8; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div>
+        <span class="kicker">GreedHunterAcademy Code Lab · Published Project</span>
+        <h1>cpprepo</h1>
+        <p class="sub">Author: @abhishekdubey-collab · Repository: abhishekdubey-collab/cpprepo</p>
+      </div>
+      <a class="gh-link" href="https://github.com/abhishekdubey-collab/cpprepo" target="_blank" rel="noopener noreferrer">View Source on GitHub →</a>
+    </header>
+    
+      <section class="file-card">
+        <div class="file-head">
+          <div class="file-meta"><span class="ext">C</span><strong>main.c</strong></div>
+          <button type="button" class="copy-btn" onclick="copyCode(0)">Copy</button>
+        </div>
+        <pre><code id="code-0">#include &lt;stdio.h&gt;
+
+int main(void) {
+    char name[64];
+    printf(&quot;What is your name? &quot;);
+    if (scanf(&quot;%63s&quot;, name) == 1) {
+        printf(&quot;\nHello, %s! Welcome to C programming.\n&quot;, name);
+    }
+    return 0;
+}
+</code></pre>
+      </section>
+    <footer>Published cleanly with GreedHunterAcademy · Prof. Abhishek Dubey</footer>
+  </main>
+  <script>
+    function copyCode(idx) {
+      var el = document.getElementById('code-' + idx);
+      if (!el || !navigator.clipboard) return;
+      navigator.clipboard.writeText(el.innerText);
+    }
+  </script>
+</body>
+</html>
